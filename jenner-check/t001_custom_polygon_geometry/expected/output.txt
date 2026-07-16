@@ -1,0 +1,18 @@
+
+  Obs              metric     units   value
+-----  ------------------  --------  ------
+    1  Number of vertices  count          5
+    2  Perimeter           units     9.7083
+    3  Area                sq units       5
+    4  Sum of angles       degrees      540
+
+                            from       to
+  Obs   vertex    x   y   vertex   vertex   length   angles
+
+    1        1    0   0        1        2   2.2361    53.13
+    2        2   -1   2        2        3   2.2361   126.87
+    3        3    0   4        3        4        1   116.57
+    4        4    1   4        4        5        2       90
+    5        5    1   2        5        1   2.2361   153.43
+
+
