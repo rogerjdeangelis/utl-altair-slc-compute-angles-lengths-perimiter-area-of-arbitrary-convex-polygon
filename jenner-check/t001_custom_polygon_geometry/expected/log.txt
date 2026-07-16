@@ -1,0 +1,59 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library WORKX uses 1 concatenated paths.
+NOTE: Option VALIDVARNAME changed to V7.
+NOTE: DATA workx.custom_polygon
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote workx.custom_polygon (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable NVERT = 5
+NOTE: PROC SQL statement used.
+NOTE: DATA _geom
+
+
+NOTE: Wrote _geom (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA workx.props
+
+
+NOTE: Read 5 rows from _geom.
+NOTE: Wrote workx.props (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable PERIM = 9.7083
+NOTE: Macro variable SUMANG = 540
+NOTE: PROC SQL statement used.
+NOTE: DATA _area
+
+
+NOTE: Wrote _area (1 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA workx.summary
+
+
+NOTE: Wrote workx.summary (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=workx.summary
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables
+NOTE: PROC PRINT data=workx.props
+
+NOTE: PROC PRINT completed: 5 observations printed, 7 variables
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_custom_polygon_geometry",
+  "source_file": "utl-altair-slc-compute-angles-lengths-perimiter-area-of-arbitrary-convex-polygon.sas",
+  "source_blob_sha": "f4f70a45ca10822f158a19b298a5378e3165e30f",
+  "source_commit": "94ca2696437a84725ea4d969c502e1b0526770ee",
+  "notes": "Kept the author's WORKX.CUSTOM_POLYGON pentagon vertex table (0,0)/(-1,2)/(0,4)/(1,4)/(1,2) and the same geometry algorithm they used in the embedded PROC R block (Euclidean side lengths, law-of-cosines interior angles via dot product, shoelace-formula area); reimplemented that R logic as a pure SAS DATA step + PROC SQL since PROC R/RHOME/sqldf/ggplot2 aren't available on a hosted engine. WORKX libname pointed at WORK instead of their local d:/wpswrkx path. Output values match their captured R listing exactly: side lengths 2.2361/2.2361/1.0000/2.0000/2.2361, angles 53.13/126.87/116.57/90.00/153.43, perimeter 9.7083 (their R rounds to 9.7082 in prose but the underlying value is the same), area 5.0000, sum of angles 540.0000."
+}
